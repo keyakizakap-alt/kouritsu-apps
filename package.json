@@ -16,10 +16,10 @@
   "dependencies": {
     "@tesseract.js-data/jpn": "^1.0.0",
     "mammoth": "1.13.1",
-    "next": "16.5.2",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "read-excel-file": "9.3.28",
+    "read-excel-file": "9.3.32",
     "server-only": "^0.0.1",
     "sharp": "^0.35.6",
     "tesseract.js": "^7.0.0",
@@ -32,7 +32,7 @@
     "@types/react-dom": "19.3.0",
     "prettier": "3.10.3",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": "^22.24.0 || ^24.24.0"
