@@ -19,7 +19,7 @@
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "read-excel-file": "9.3.32",
+    "read-excel-file": "9.3.33",
     "server-only": "^0.0.1",
     "sharp": "^0.35.6",
     "tesseract.js": "^7.0.0",
